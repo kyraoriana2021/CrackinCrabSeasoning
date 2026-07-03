@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-display: "Alfa Slab One", ui-serif, serif;
+  
+  --color-brand-red: #d84315;
+  --color-brand-banner: #a3200b;
+  --color-brand-dark: #1c0a05;
+  --color-brand-surface: #2a0f08;
+  --color-brand-surface-light: #3e170c;
+  --color-brand-light: #f5e6d3;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-sans bg-brand-dark text-brand-light antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif tracking-tight;
+}

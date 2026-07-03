@@ -1,0 +1,8 @@
+{
+  "name": "Crackin Crab Seasoning LLC",
+  "description": "Premium Seafood Seasoning Company landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
